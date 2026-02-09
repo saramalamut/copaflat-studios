@@ -1,0 +1,79 @@
+{
+  "nav": {
+    "home": "Início",
+    "screenplays": "Roteiros",
+    "books": "Livros",
+    "productions": "Produções",
+    "contact": "Contato"
+  },
+  "home": {
+    "hero": {
+      "title": "Copaflat Studios",
+      "subtitle": "Dando vida às histórias através de roteiros, livros e produções",
+      "cta": "Explore Nosso Trabalho"
+    },
+    "about": {
+      "title": "Sobre Nós",
+      "description": "Copaflat Studios é uma editora criativa sediada no Brasil, dedicada a produzir roteiros, livros e produções cinematográficas envolventes. Nosso trabalho abrange múltiplos gêneros e formatos, desde dramas intimistas de personagens até narrativas históricas épicas."
+    },
+    "featured": {
+      "title": "Trabalhos em Destaque",
+      "viewAll": "Ver Todos"
+    }
+  },
+  "screenplays": {
+    "title": "Roteiros",
+    "subtitle": "Roteiros originais para cinema e televisão",
+    "readMore": "Leia Mais",
+    "audition": "Fazer teste para este papel"
+  },
+  "ovadia": {
+    "title": "Ovadia",
+    "synopsis": "Um poderoso drama histórico que acompanha a jornada extraordinária de uma família judaica sefardita através de séculos de exílio, resiliência e redenção. Da Inquisição na Espanha às vibrantes comunidades do Império Otomano, esta saga épica entrelaça temas de fé, identidade e os laços duradouros da família.",
+    "characters": "Personagens",
+    "auditionOpen": "Testes Abertos",
+    "auditionClosed": "Testes Fechados",
+    "applyNow": "Inscreva-se"
+  },
+  "audition": {
+    "title": "Inscrição para Teste",
+    "subtitle": "Candidate-se ao papel de",
+    "form": {
+      "fullName": "Nome Completo",
+      "email": "Endereço de Email",
+      "phone": "Telefone",
+      "address": "Endereço",
+      "portfolio": "Portfólio/Currículo",
+      "portfolioHelp": "Envie seu portfólio, currículo ou demo reel (PDF, DOC ou link de vídeo)",
+      "notes": "Observações Adicionais",
+      "notesPlaceholder": "Conte-nos sobre sua experiência e por que você está interessado neste papel...",
+      "submit": "Enviar Inscrição",
+      "submitting": "Enviando...",
+      "success": "Inscrição enviada com sucesso! Entraremos em contato em breve.",
+      "error": "Houve um erro ao enviar sua inscrição. Por favor, tente novamente."
+    },
+    "back": "Voltar para Ovadia"
+  },
+  "books": {
+    "title": "Livros",
+    "subtitle": "Obras publicadas e próximos lançamentos",
+    "buyNow": "Comprar",
+    "comingSoon": "Em Breve"
+  },
+  "productions": {
+    "title": "Produções",
+    "subtitle": "Projetos de cinema e televisão",
+    "watchNow": "Assistir",
+    "inProduction": "Em Produção"
+  },
+  "footer": {
+    "rights": "Todos os direitos reservados.",
+    "contact": "Contato",
+    "followUs": "Siga-nos"
+  },
+  "common": {
+    "loading": "Carregando...",
+    "error": "Algo deu errado",
+    "required": "Obrigatório"
+  }
+}

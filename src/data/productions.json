@@ -1,0 +1,104 @@
+{
+  "productions": [
+    {
+      "id": "ovadia-film",
+      "title": {
+        "en": "Ovadia",
+        "pt": "Ovadia"
+      },
+      "type": {
+        "en": "Feature Film",
+        "pt": "Longa-metragem"
+      },
+      "description": {
+        "en": "An epic historical drama chronicling the journey of a Sephardic Jewish family through centuries of exile. Currently in pre-production with casting underway.",
+        "pt": "Um épico drama histórico que narra a jornada de uma família judaica sefardita através de séculos de exílio. Atualmente em pré-produção com elenco em andamento."
+      },
+      "status": {
+        "en": "Pre-Production",
+        "pt": "Pré-Produção"
+      },
+      "year": 2025,
+      "director": "TBA",
+      "runtime": null,
+      "watchLink": null,
+      "image": "/images/ovadia-production.jpg",
+      "featured": true
+    },
+    {
+      "id": "coastal-dreams-film",
+      "title": {
+        "en": "Coastal Dreams",
+        "pt": "Sonhos Costeiros"
+      },
+      "type": {
+        "en": "Feature Film",
+        "pt": "Longa-metragem"
+      },
+      "description": {
+        "en": "A touching drama about returning home, reconciliation, and rediscovering what truly matters. Premiered at the São Paulo International Film Festival.",
+        "pt": "Um drama tocante sobre voltar para casa, reconciliação e redescobrir o que realmente importa. Estreou no Festival Internacional de Cinema de São Paulo."
+      },
+      "status": {
+        "en": "Released",
+        "pt": "Lançado"
+      },
+      "year": 2024,
+      "director": "Ana Santos",
+      "runtime": 118,
+      "watchLink": "#",
+      "image": "/images/coastal-dreams-production.jpg",
+      "featured": true
+    },
+    {
+      "id": "hidden-letters",
+      "title": {
+        "en": "Hidden Letters",
+        "pt": "Cartas Escondidas"
+      },
+      "type": {
+        "en": "Limited Series (6 episodes)",
+        "pt": "Série Limitada (6 episódios)"
+      },
+      "description": {
+        "en": "Based on 'The Last Letter' screenplay. A gripping mystery series that uncovers secrets spanning decades. Currently in development.",
+        "pt": "Baseado no roteiro 'A Última Carta'. Uma série de mistério envolvente que descobre segredos de décadas. Atualmente em desenvolvimento."
+      },
+      "status": {
+        "en": "In Development",
+        "pt": "Em Desenvolvimento"
+      },
+      "year": 2025,
+      "director": "TBA",
+      "runtime": null,
+      "watchLink": null,
+      "image": "/images/hidden-letters.jpg",
+      "featured": false
+    },
+    {
+      "id": "voices-of-brazil",
+      "title": {
+        "en": "Voices of Brazil",
+        "pt": "Vozes do Brasil"
+      },
+      "type": {
+        "en": "Documentary Series",
+        "pt": "Série Documental"
+      },
+      "description": {
+        "en": "An anthology documentary series exploring the diverse stories and cultures that make up the Brazilian identity. Each episode focuses on a different community or tradition.",
+        "pt": "Uma série documental antológica que explora as diversas histórias e culturas que compõem a identidade brasileira. Cada episódio foca em uma comunidade ou tradição diferente."
+      },
+      "status": {
+        "en": "In Production",
+        "pt": "Em Produção"
+      },
+      "year": 2024,
+      "director": "Various",
+      "runtime": null,
+      "watchLink": null,
+      "image": "/images/voices-brazil.jpg",
+      "featured": true
+    }
+  ]
+}

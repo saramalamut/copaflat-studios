@@ -1,0 +1,112 @@
+{
+  "characters": [
+    {
+      "id": "ovadia-senior",
+      "name": "Ovadia (Senior)",
+      "age": "55-65",
+      "description": {
+        "en": "The family patriarch. A wise and devout merchant who leads his family through exile from Spain. His faith and leadership hold the family together during their darkest hours.",
+        "pt": "O patriarca da família. Um comerciante sábio e devoto que lidera sua família através do exílio da Espanha. Sua fé e liderança mantêm a família unida durante os momentos mais sombrios."
+      },
+      "auditionOpen": false,
+      "isMainCharacter": true,
+      "gender": "Male"
+    },
+    {
+      "id": "miriam",
+      "name": "Miriam",
+      "age": "45-55",
+      "description": {
+        "en": "Ovadia's wife. A strong and resilient woman who is the emotional anchor of the family. She carries the traditions and recipes that connect generations.",
+        "pt": "Esposa de Ovadia. Uma mulher forte e resiliente que é a âncora emocional da família. Ela carrega as tradições e receitas que conectam gerações."
+      },
+      "auditionOpen": true,
+      "isMainCharacter": false,
+      "gender": "Female"
+    },
+    {
+      "id": "david",
+      "name": "David",
+      "age": "25-35",
+      "description": {
+        "en": "The eldest son. Torn between his father's traditional ways and the opportunities of the new world. His internal conflict drives much of the family drama.",
+        "pt": "O filho mais velho. Dividido entre os costumes tradicionais de seu pai e as oportunidades do novo mundo. Seu conflito interno impulsiona grande parte do drama familiar."
+      },
+      "auditionOpen": true,
+      "isMainCharacter": false,
+      "gender": "Male"
+    },
+    {
+      "id": "rachel",
+      "name": "Rachel",
+      "age": "18-25",
+      "description": {
+        "en": "The youngest daughter. Spirited and curious, she represents the hope and adaptability of the new generation while honoring her heritage.",
+        "pt": "A filha mais nova. Espirituosa e curiosa, ela representa a esperança e adaptabilidade da nova geração enquanto honra sua herança."
+      },
+      "auditionOpen": true,
+      "isMainCharacter": false,
+      "gender": "Female"
+    },
+    {
+      "id": "solomon",
+      "name": "Solomon",
+      "age": "30-40",
+      "description": {
+        "en": "Ovadia's brother. A scholar and rabbi who provides spiritual guidance. His debates with Ovadia reveal the philosophical depth of their faith.",
+        "pt": "Irmão de Ovadia. Um estudioso e rabino que oferece orientação espiritual. Seus debates com Ovadia revelam a profundidade filosófica de sua fé."
+      },
+      "auditionOpen": true,
+      "isMainCharacter": false,
+      "gender": "Male"
+    },
+    {
+      "id": "esther",
+      "name": "Esther",
+      "age": "20-30",
+      "description": {
+        "en": "David's wife. A convert to Judaism who brings an outsider's perspective to the family traditions while fully embracing her new identity.",
+        "pt": "Esposa de David. Uma convertida ao judaísmo que traz uma perspectiva de fora para as tradições familiares enquanto abraça completamente sua nova identidade."
+      },
+      "auditionOpen": true,
+      "isMainCharacter": false,
+      "gender": "Female"
+    },
+    {
+      "id": "young-ovadia",
+      "name": "Young Ovadia",
+      "age": "8-12",
+      "description": {
+        "en": "Ovadia's grandson, named after him. The bridge between past and future, carrying the family legacy into a new era.",
+        "pt": "Neto de Ovadia, que leva seu nome. A ponte entre passado e futuro, carregando o legado familiar para uma nova era."
+      },
+      "auditionOpen": true,
+      "isMainCharacter": false,
+      "gender": "Male"
+    },
+    {
+      "id": "ahmed",
+      "name": "Ahmed",
+      "age": "40-50",
+      "description": {
+        "en": "An Ottoman merchant who becomes the family's ally and friend. His character explores the theme of interfaith friendship and mutual respect.",
+        "pt": "Um comerciante otomano que se torna aliado e amigo da família. Seu personagem explora o tema da amizade inter-religiosa e respeito mútuo."
+      },
+      "auditionOpen": true,
+      "isMainCharacter": false,
+      "gender": "Male"
+    },
+    {
+      "id": "isabella",
+      "name": "Isabella",
+      "age": "35-45",
+      "description": {
+        "en": "A crypto-Jew living in Portugal who secretly helps refugees escape the Inquisition. Her dangerous double life is a testament to courage.",
+        "pt": "Uma criptojudia vivendo em Portugal que secretamente ajuda refugiados a escapar da Inquisição. Sua perigosa vida dupla é um testemunho de coragem."
+      },
+      "auditionOpen": true,
+      "isMainCharacter": false,
+      "gender": "Female"
+    }
+  ]
+}

@@ -1,0 +1,73 @@
+{
+  "books": [
+    {
+      "id": "roots-of-faith",
+      "title": {
+        "en": "Roots of Faith",
+        "pt": "Raízes da Fé"
+      },
+      "author": "Copaflat Studios",
+      "description": {
+        "en": "A companion book to the Ovadia screenplay, exploring the historical context and research behind the story. Features photographs, maps, and personal accounts from Sephardic communities around the world.",
+        "pt": "Um livro complementar ao roteiro Ovadia, explorando o contexto histórico e a pesquisa por trás da história. Apresenta fotografias, mapas e relatos pessoais de comunidades sefarditas ao redor do mundo."
+      },
+      "genre": {
+        "en": "Historical Non-Fiction",
+        "pt": "Não-Ficção Histórica"
+      },
+      "pages": 320,
+      "isbn": "978-85-XXXXX-XX-X",
+      "year": 2024,
+      "status": "published",
+      "buyLink": "#",
+      "image": "/images/roots-of-faith.jpg",
+      "featured": true
+    },
+    {
+      "id": "stories-of-the-coast",
+      "title": {
+        "en": "Stories of the Coast",
+        "pt": "Histórias do Litoral"
+      },
+      "author": "Copaflat Studios",
+      "description": {
+        "en": "A collection of short stories set in the coastal towns of Brazil. Each tale captures the unique spirit, traditions, and characters that make these communities special.",
+        "pt": "Uma coleção de contos ambientados nas cidades litorâneas do Brasil. Cada história captura o espírito único, tradições e personagens que tornam essas comunidades especiais."
+      },
+      "genre": {
+        "en": "Fiction / Short Stories",
+        "pt": "Ficção / Contos"
+      },
+      "pages": 240,
+      "isbn": "978-85-XXXXX-XX-X",
+      "year": 2023,
+      "status": "published",
+      "buyLink": "#",
+      "image": "/images/stories-coast.jpg",
+      "featured": true
+    },
+    {
+      "id": "writing-for-screen",
+      "title": {
+        "en": "Writing for the Screen: A Brazilian Perspective",
+        "pt": "Escrevendo para as Telas: Uma Perspectiva Brasileira"
+      },
+      "author": "Copaflat Studios",
+      "description": {
+        "en": "A practical guide to screenwriting that combines international techniques with the unique voice and storytelling traditions of Brazilian cinema and television.",
+        "pt": "Um guia prático de roteirização que combina técnicas internacionais com a voz única e tradições narrativas do cinema e televisão brasileiros."
+      },
+      "genre": {
+        "en": "Non-Fiction / Craft",
+        "pt": "Não-Ficção / Técnica"
+      },
+      "pages": 280,
+      "isbn": "978-85-XXXXX-XX-X",
+      "year": 2025,
+      "status": "coming_soon",
+      "buyLink": null,
+      "image": "/images/writing-screen.jpg",
+      "featured": false
+    }
+  ]
+}

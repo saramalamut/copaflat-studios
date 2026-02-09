@@ -1,0 +1,79 @@
+{
+  "nav": {
+    "home": "Home",
+    "screenplays": "Screenplays",
+    "books": "Books",
+    "productions": "Productions",
+    "contact": "Contact"
+  },
+  "home": {
+    "hero": {
+      "title": "Copaflat Studios",
+      "subtitle": "Bringing stories to life through screenplays, books, and productions",
+      "cta": "Explore Our Work"
+    },
+    "about": {
+      "title": "About Us",
+      "description": "Copaflat Studios is a creative publishing house based in Brazil, dedicated to producing compelling screenplays, books, and film productions. Our work spans multiple genres and formats, from intimate character dramas to epic historical narratives."
+    },
+    "featured": {
+      "title": "Featured Work",
+      "viewAll": "View All"
+    }
+  },
+  "screenplays": {
+    "title": "Screenplays",
+    "subtitle": "Original scripts for film and television",
+    "readMore": "Read More",
+    "audition": "Audition for this role"
+  },
+  "ovadia": {
+    "title": "Ovadia",
+    "synopsis": "A powerful historical drama following the extraordinary journey of a Sephardic Jewish family through centuries of exile, resilience, and redemption. From the Inquisition in Spain to the vibrant communities of the Ottoman Empire, this epic tale weaves together themes of faith, identity, and the enduring bonds of family.",
+    "characters": "Characters",
+    "auditionOpen": "Auditions Open",
+    "auditionClosed": "Auditions Closed",
+    "applyNow": "Apply Now"
+  },
+  "audition": {
+    "title": "Audition Application",
+    "subtitle": "Apply for the role of",
+    "form": {
+      "fullName": "Full Name",
+      "email": "Email Address",
+      "phone": "Phone Number",
+      "address": "Address",
+      "portfolio": "Portfolio/Resume",
+      "portfolioHelp": "Upload your portfolio, resume, or demo reel (PDF, DOC, or video link)",
+      "notes": "Additional Notes",
+      "notesPlaceholder": "Tell us about your experience and why you're interested in this role...",
+      "submit": "Submit Application",
+      "submitting": "Submitting...",
+      "success": "Application submitted successfully! We will be in touch soon.",
+      "error": "There was an error submitting your application. Please try again."
+    },
+    "back": "Back to Ovadia"
+  },
+  "books": {
+    "title": "Books",
+    "subtitle": "Published works and upcoming releases",
+    "buyNow": "Buy Now",
+    "comingSoon": "Coming Soon"
+  },
+  "productions": {
+    "title": "Productions",
+    "subtitle": "Film and television projects",
+    "watchNow": "Watch Now",
+    "inProduction": "In Production"
+  },
+  "footer": {
+    "rights": "All rights reserved.",
+    "contact": "Contact Us",
+    "followUs": "Follow Us"
+  },
+  "common": {
+    "loading": "Loading...",
+    "error": "Something went wrong",
+    "required": "Required"
+  }
+}

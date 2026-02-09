@@ -1,0 +1,94 @@
+{
+  "screenplays": [
+    {
+      "id": "ovadia",
+      "slug": "ovadia",
+      "title": {
+        "en": "Ovadia",
+        "pt": "Ovadia"
+      },
+      "genre": {
+        "en": "Historical Drama",
+        "pt": "Drama Histórico"
+      },
+      "logline": {
+        "en": "A Sephardic Jewish family's journey through centuries of exile, from the Spanish Inquisition to the Ottoman Empire.",
+        "pt": "A jornada de uma família judaica sefardita através de séculos de exílio, da Inquisição Espanhola ao Império Otomano."
+      },
+      "synopsis": {
+        "en": "A powerful historical drama following the extraordinary journey of a Sephardic Jewish family through centuries of exile, resilience, and redemption. From the Inquisition in Spain to the vibrant communities of the Ottoman Empire, this epic tale weaves together themes of faith, identity, and the enduring bonds of family.",
+        "pt": "Um poderoso drama histórico que acompanha a jornada extraordinária de uma família judaica sefardita através de séculos de exílio, resiliência e redenção. Da Inquisição na Espanha às vibrantes comunidades do Império Otomano, esta saga épica entrelaça temas de fé, identidade e os laços duradouros da família."
+      },
+      "format": "Feature Film",
+      "pages": 145,
+      "status": {
+        "en": "In Development",
+        "pt": "Em Desenvolvimento"
+      },
+      "year": 2024,
+      "hasAuditions": true,
+      "image": "/images/ovadia-poster.jpg",
+      "featured": true
+    },
+    {
+      "id": "coastal-dreams",
+      "slug": "coastal-dreams",
+      "title": {
+        "en": "Coastal Dreams",
+        "pt": "Sonhos Costeiros"
+      },
+      "genre": {
+        "en": "Drama",
+        "pt": "Drama"
+      },
+      "logline": {
+        "en": "A young architect returns to her coastal hometown to face the past she left behind.",
+        "pt": "Uma jovem arquiteta retorna à sua cidade costeira natal para enfrentar o passado que deixou para trás."
+      },
+      "synopsis": {
+        "en": "After years in São Paulo, Marina returns to her small coastal town when her father falls ill. What begins as a brief visit becomes a journey of reconciliation with her roots, her first love, and the dreams she abandoned.",
+        "pt": "Após anos em São Paulo, Marina retorna à sua pequena cidade litorânea quando seu pai adoece. O que começa como uma breve visita se torna uma jornada de reconciliação com suas raízes, seu primeiro amor e os sonhos que ela abandonou."
+      },
+      "format": "Feature Film",
+      "pages": 110,
+      "status": {
+        "en": "Completed",
+        "pt": "Finalizado"
+      },
+      "year": 2023,
+      "hasAuditions": false,
+      "image": "/images/coastal-dreams.jpg",
+      "featured": true
+    },
+    {
+      "id": "the-last-letter",
+      "slug": "the-last-letter",
+      "title": {
+        "en": "The Last Letter",
+        "pt": "A Última Carta"
+      },
+      "genre": {
+        "en": "Mystery/Thriller",
+        "pt": "Mistério/Suspense"
+      },
+      "logline": {
+        "en": "A journalist discovers a series of unsent letters that reveal a decades-old conspiracy.",
+        "pt": "Uma jornalista descobre uma série de cartas não enviadas que revelam uma conspiração de décadas."
+      },
+      "synopsis": {
+        "en": "When investigative journalist Clara inherits her grandmother's old house, she finds a box of unsent letters dating back to the 1970s. As she pieces together their meaning, she uncovers a web of secrets that threatens powerful people who will stop at nothing to keep the past buried.",
+        "pt": "Quando a jornalista investigativa Clara herda a antiga casa de sua avó, ela encontra uma caixa de cartas não enviadas datadas dos anos 1970. À medida que ela decifra seu significado, descobre uma teia de segredos que ameaça pessoas poderosas que farão de tudo para manter o passado enterrado."
+      },
+      "format": "Limited Series",
+      "pages": 240,
+      "status": {
+        "en": "In Development",
+        "pt": "Em Desenvolvimento"
+      },
+      "year": 2024,
+      "hasAuditions": false,
+      "image": "/images/last-letter.jpg",
+      "featured": false
+    }
+  ]
+}
